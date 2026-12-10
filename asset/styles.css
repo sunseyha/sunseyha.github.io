@@ -218,8 +218,8 @@ a:focus-visible {
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
   gap: 72px;
-  width: calc(100% - 80px);
-  max-width: 1080px;
+  width: calc(100% - 40px);
+  max-width: 1320px;
   margin: 64px auto 72px;
 }
 
@@ -508,8 +508,8 @@ h1 {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 24px;
-  width: calc(100% - 80px);
-  max-width: 1080px;
+  width: calc(100% - 40px);
+  max-width: 1320px;
   margin: 0 auto;
   padding: 10px 0 12px;
   border-top: 1px solid var(--border);
@@ -521,14 +521,14 @@ h1 {
   .page {
     grid-template-columns: 240px minmax(0, 1fr);
     gap: 36px;
-    width: calc(100% - 48px);
+    width: calc(100% - 24px);
     margin-top: 40px;
   }
   .sidebar {
     padding-right: 24px;
   }
   .footer {
-    width: calc(100% - 48px);
+    width: calc(100% - 24px);
   }
 }
 
@@ -630,3 +630,15 @@ h1 {
     flex-shrink: 0;
   }
 }
+
+.project-tool { margin: 0 0 28px; }
+.tool-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 0 0 16px; }
+.project-tool button, .project-tool input { font: inherit; color: inherit; }
+.project-tool button { padding: 6px 14px; border: 1px solid var(--border); background: none; border-radius: 6px; cursor: pointer; }
+.project-tool button:disabled { opacity: .5; cursor: default; }
+.project-tool input[type="number"] { background: none; border: 1px solid var(--border); border-radius: 4px; padding: 2px 6px; }
+.tool-status { color: var(--muted); }
+.tool-result { margin: 24px 0; }
+.tool-result img { display: block; max-width: 100%; border: 1px solid var(--border); border-radius: 6px; }
+.tool-result p { margin: 8px 0; }
+.tool-error { color: crimson; }
