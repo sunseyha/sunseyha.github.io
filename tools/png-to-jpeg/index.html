@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PNG to JPEG (Python in the browser)</title>
+  <link rel="stylesheet" href="../../asset/styles.css" />
+  <style>.standalone { width: calc(100% - 40px); max-width: 720px; margin: 64px auto; } .standalone a { color: inherit; }</style>
+</head>
+<body>
+  <main class="standalone">
+    <p><a href="../../#project/png-to-jpeg">← Back</a></p>
+    <h1>PNG → JPEG</h1>
+    <p>Converts with Python (Pillow) running in your browser via Pyodide. Your images never leave your device.</p>
+    <div class="project-tool" id="tool"></div>
+  </main>
+  <script src="tool.js"></script>
+  <script>mountPngToJpeg(document.getElementById("tool"), "");</script>
+</body>
+</html>
