@@ -1,0 +1,794 @@
+{
+    "site": {
+        "name": "Sun Seyha",
+        "nativeName": "ស៊ុន​ សីហា / 孙抒晗",
+        "portrait": "asset/profile.jpg",
+        "links": {
+            "linkedin": "https://www.linkedin.com/in/seyha-sun-3762461a1/",
+            "github": "https://github.com/sunseyha",
+            "facebook": "https://facebook.com/seyha.sun.2707",
+            "wechat": "https://www.wechat.com/"
+        },
+        "projects": {
+            "academic-homepage": {
+                "thumbnail": "asset/pro/pro1.jpg"
+            },
+            "code-on-github": {
+                "thumbnail": "asset/pro/pro1.jpg"
+            },
+            "research-notes-demo": {
+                "thumbnail": "asset/pro/pro1.jpg"
+            }
+        },
+        "socialLabels": {
+            "linkedin": "LinkedIn",
+            "github": "GitHub",
+            "facebook": "Facebook",
+            "wechat": "WeChat"
+        }
+    },
+    "languageOrder": [
+        "en",
+        "km",
+        "zh"
+    ],
+    "defaultLanguage": "en",
+    "translations": {
+        "button": {
+            "en": "ENG",
+            "km": "ខ្មែរ",
+            "zh": "中文"
+        },
+        "title": {
+            "en": "Sun Seyha | Academic Homepage",
+            "km": "ស៊ុន សីហា | គេហទំព័រសិក្សា",
+            "zh": "孙抒晗 | 学术主页"
+        },
+        "description": {
+            "en": "Sun Seyha's academic homepage. Master's student at Beijing Institute of Technology.",
+            "km": "គេហទំព័រសិក្សារបស់ ស៊ុន សីហា និស្សិតថ្នាក់អនុបណ្ឌិតនៅវិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង។",
+            "zh": "孙抒晗的学术主页。北京理工大学硕士研究生。"
+        },
+        "themeDark": {
+            "en": "Switch to dark theme",
+            "km": "ប្ដូរទៅរូបរាងងងឹត",
+            "zh": "切换到深色主题"
+        },
+        "themeLight": {
+            "en": "Switch to light theme",
+            "km": "ប្ដូរទៅរូបរាងភ្លឺ",
+            "zh": "切换到浅色主题"
+        },
+        "navigationLabel": {
+            "en": "Main navigation",
+            "km": "ម៉ឺនុយមេ",
+            "zh": "主导航"
+        },
+        "navigation": {
+            "home": {
+                "en": "Home",
+                "km": "ទំព័រដើម",
+                "zh": "首页"
+            },
+            "project": {
+                "en": "Project",
+                "km": "គម្រោង",
+                "zh": "项目"
+            },
+            "cv": {
+                "en": "CV",
+                "km": "ប្រវត្តិរូប",
+                "zh": "简历"
+            },
+            "code": {
+                "en": "Code",
+                "km": "កូដ",
+                "zh": "代码"
+            },
+            "personal": {
+                "en": "Personal",
+                "km": "ផ្ទាល់ខ្លួន",
+                "zh": "个人"
+            }
+        },
+        "subtitle": [
+            {
+                "en": "Master's Student",
+                "km": "និស្សិតថ្នាក់អនុបណ្ឌិត",
+                "zh": "硕士研究生"
+            },
+            {
+                "en": "Beijing Institute of Technology",
+                "km": "វិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង",
+                "zh": "北京理工大学"
+            }
+        ],
+        "social": {
+            "en": "Social",
+            "km": "បណ្ដាញសង្គម",
+            "zh": "社交平台"
+        },
+        "contact": {
+            "en": "Contact:",
+            "km": "ទំនាក់ទំនង៖",
+            "zh": "联系方式："
+        },
+        "address": [
+            {
+                "en": "Beijing Institute of Technology",
+                "km": "វិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង",
+                "zh": "北京理工大学"
+            },
+            {
+                "en": "Beijing, China",
+                "km": "ប៉េកាំង ប្រទេសចិន",
+                "zh": "中国北京"
+            }
+        ],
+        "footer": [
+            {
+                "en": "Sun Seyha — Academic homepage",
+                "km": "ស៊ុន សីហា — គេហទំព័រសិក្សា",
+                "zh": "孙抒晗 — 学术主页"
+            },
+            {
+                "en": "Beijing, China",
+                "km": "ប៉េកាំង ប្រទេសចិន",
+                "zh": "中国北京"
+            }
+        ],
+        "pages": {
+            "home": {
+                "title": {
+                    "en": "About me",
+                    "km": "អំពីខ្ញុំ",
+                    "zh": "关于我"
+                },
+                "region": {
+                    "en": "About me content",
+                    "km": "មាតិកាអំពីខ្ញុំ",
+                    "zh": "关于我的内容"
+                },
+                "portraitAlt": {
+                    "en": "Profile photo of Sun Seyha",
+                    "km": "រូបថតរបស់ ស៊ុន សីហា",
+                    "zh": "孙抒晗的个人照片"
+                },
+                "blocks": [
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "I am currently pursuing a master's degree at Beijing Institute of Technology."
+                            ],
+                            "km": [
+                                "បច្ចុប្បន្ន ខ្ញុំកំពុងសិក្សាថ្នាក់អនុបណ្ឌិតនៅវិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង។"
+                            ],
+                            "zh": [
+                                "我目前在北京理工大学攻读硕士学位。"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "This website is a space to share my academic work, projects, code, and personal updates."
+                            ],
+                            "km": [
+                                "គេហទំព័រនេះជាកន្លែងចែករំលែកការងារសិក្សា គម្រោង កូដ និងព័ត៌មានផ្ទាល់ខ្លួនរបស់ខ្ញុំ។"
+                            ],
+                            "zh": [
+                                "这个网站用于分享我的学术工作、项目、代码和个人近况。"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "Explore my ",
+                                {
+                                    "text": "projects",
+                                    "href": "#project"
+                                },
+                                ", browse my ",
+                                {
+                                    "text": "code",
+                                    "href": "#code"
+                                },
+                                ", or read about my ",
+                                {
+                                    "text": "education",
+                                    "href": "#cv"
+                                },
+                                "."
+                            ],
+                            "km": [
+                                "ស្វែងយល់អំពី ",
+                                {
+                                    "text": "គម្រោង",
+                                    "href": "#project"
+                                },
+                                " មើល ",
+                                {
+                                    "text": "កូដ",
+                                    "href": "#code"
+                                },
+                                " ឬអានអំពី ",
+                                {
+                                    "text": "ការសិក្សា",
+                                    "href": "#cv"
+                                },
+                                " របស់ខ្ញុំ។"
+                            ],
+                            "zh": [
+                                "欢迎了解我的",
+                                {
+                                    "text": "项目",
+                                    "href": "#project"
+                                },
+                                "、浏览我的",
+                                {
+                                    "text": "代码",
+                                    "href": "#code"
+                                },
+                                "，或阅读我的",
+                                {
+                                    "text": "教育经历",
+                                    "href": "#cv"
+                                },
+                                "。"
+                            ]
+                        }
+                    }
+                ]
+            },
+            "cv": {
+                "title": {
+                    "en": "CV",
+                    "km": "ប្រវត្តិរូប",
+                    "zh": "简历"
+                },
+                "region": {
+                    "en": "CV content",
+                    "km": "មាតិកាប្រវត្តិរូប",
+                    "zh": "简历内容"
+                },
+                "blocks": [
+                    {
+                        "type": "heading",
+                        "text": {
+                            "en": "Education",
+                            "km": "ការអប់រំ",
+                            "zh": "教育经历"
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                {
+                                    "strong": "Master's studies"
+                                },
+                                {
+                                    "break": true
+                                },
+                                "Beijing Institute of Technology",
+                                {
+                                    "break": true
+                                },
+                                "Beijing, China"
+                            ],
+                            "km": [
+                                {
+                                    "strong": "ការសិក្សាថ្នាក់អនុបណ្ឌិត"
+                                },
+                                {
+                                    "break": true
+                                },
+                                "វិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង",
+                                {
+                                    "break": true
+                                },
+                                "ប៉េកាំង ប្រទេសចិន"
+                            ],
+                            "zh": [
+                                {
+                                    "strong": "硕士研究生"
+                                },
+                                {
+                                    "break": true
+                                },
+                                "北京理工大学",
+                                {
+                                    "break": true
+                                },
+                                "中国北京"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "For my professional background, visit ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                "."
+                            ],
+                            "km": [
+                                "សម្រាប់ព័ត៌មានអំពីបទពិសោធន៍ការងាររបស់ខ្ញុំ សូមចូលមើល ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                "។"
+                            ],
+                            "zh": [
+                                "若想了解我的职业经历，请访问 ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                "。"
+                            ]
+                        }
+                    }
+                ]
+            },
+            "code": {
+                "title": {
+                    "en": "Code",
+                    "km": "កូដ",
+                    "zh": "代码"
+                },
+                "region": {
+                    "en": "Code content",
+                    "km": "មាតិកាកូដ",
+                    "zh": "代码内容"
+                },
+                "blocks": [
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "You can find my public repositories and coding activity on ",
+                                {
+                                    "text": "GitHub",
+                                    "link": "github"
+                                },
+                                "."
+                            ],
+                            "km": [
+                                "អ្នកអាចមើលឃ្លាំងកូដសាធារណៈ និងសកម្មភាពសរសេរកូដរបស់ខ្ញុំនៅលើ ",
+                                {
+                                    "text": "GitHub",
+                                    "link": "github"
+                                },
+                                "។"
+                            ],
+                            "zh": [
+                                "你可以在 ",
+                                {
+                                    "text": "GitHub",
+                                    "link": "github"
+                                },
+                                " 查看我的公开代码仓库和编程动态。"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "heading",
+                        "text": {
+                            "en": "This website",
+                            "km": "គេហទំព័រនេះ",
+                            "zh": "这个网站"
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "This homepage uses HTML, CSS, and JavaScript, with no framework or external UI libraries. It keeps the layout simple and the navigation interactive."
+                            ],
+                            "km": [
+                                "គេហទំព័រនេះប្រើ HTML, CSS និង JavaScript ដោយគ្មាន framework ឬបណ្ណាល័យ UI ខាងក្រៅ។ វាមានប្លង់សាមញ្ញ និងម៉ឺនុយអន្តរកម្ម។"
+                            ],
+                            "zh": [
+                                "这个主页使用 HTML、CSS 和 JavaScript，没有使用框架或外部界面库。页面布局简洁，导航支持交互。"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "Read more on the ",
+                                {
+                                    "text": "Project page",
+                                    "href": "#project"
+                                },
+                                "."
+                            ],
+                            "km": [
+                                "អានបន្ថែមនៅ ",
+                                {
+                                    "text": "ទំព័រគម្រោង",
+                                    "href": "#project"
+                                },
+                                "។"
+                            ],
+                            "zh": [
+                                "在",
+                                {
+                                    "text": "项目页面",
+                                    "href": "#project"
+                                },
+                                "了解更多。"
+                            ]
+                        }
+                    }
+                ]
+            },
+            "personal": {
+                "title": {
+                    "en": "Personal",
+                    "km": "ផ្ទាល់ខ្លួន",
+                    "zh": "个人"
+                },
+                "region": {
+                    "en": "Personal content",
+                    "km": "មាតិកាផ្ទាល់ខ្លួន",
+                    "zh": "个人内容"
+                },
+                "blocks": [
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "I'm Sun Seyha, currently based in Beijing while pursuing my master's degree at Beijing Institute of Technology."
+                            ],
+                            "km": [
+                                "ខ្ញុំឈ្មោះ ស៊ុន សីហា បច្ចុប្បន្នរស់នៅទីក្រុងប៉េកាំង ខណៈកំពុងសិក្សាថ្នាក់អនុបណ្ឌិតនៅវិទ្យាស្ថានបច្ចេកវិទ្យាប៉េកាំង។"
+                            ],
+                            "zh": [
+                                "我是孙抒晗，目前在北京生活，并在北京理工大学攻读硕士学位。"
+                            ]
+                        }
+                    },
+                    {
+                        "type": "paragraph",
+                        "parts": {
+                            "en": [
+                                "This space brings together my studies, projects, and code. You can also find me on ",
+                                {
+                                    "text": "Facebook",
+                                    "link": "facebook"
+                                },
+                                " or connect with me on ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                "."
+                            ],
+                            "km": [
+                                "ទីនេះប្រមូលផ្ដុំការសិក្សា គម្រោង និងកូដរបស់ខ្ញុំ។ អ្នកអាចរកខ្ញុំនៅលើ ",
+                                {
+                                    "text": "Facebook",
+                                    "link": "facebook"
+                                },
+                                " ឬទាក់ទងខ្ញុំតាម ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                "។"
+                            ],
+                            "zh": [
+                                "这里汇集了我的学习经历、项目和代码。你也可以在 ",
+                                {
+                                    "text": "Facebook",
+                                    "link": "facebook"
+                                },
+                                " 找到我，或通过 ",
+                                {
+                                    "text": "LinkedIn",
+                                    "link": "linkedin"
+                                },
+                                " 与我联系。"
+                            ]
+                        }
+                    }
+                ]
+            }
+        },
+        "project": {
+            "title": {
+                "en": "Project",
+                "km": "គម្រោង",
+                "zh": "项目"
+            },
+            "region": {
+                "en": "Project content",
+                "km": "មាតិកាគម្រោង",
+                "zh": "项目内容"
+            },
+            "languagesLabel": {
+                "en": "Languages",
+                "km": "ភាសាកូដ",
+                "zh": "编程语言"
+            },
+            "detailsCaption": {
+                "en": "Project details",
+                "km": "ព័ត៌មានលម្អិតអំពីគម្រោង",
+                "zh": "项目详情"
+            },
+            "items": {
+                "academic-homepage": {
+                    "title": {
+                        "en": "Academic homepage",
+                        "km": "គេហទំព័រសិក្សា",
+                        "zh": "学术主页"
+                    },
+                    "summary": {
+                        "en": "A personal homepage for my academic background, projects, code, and updates.",
+                        "km": "គេហទំព័រផ្ទាល់ខ្លួនសម្រាប់ប្រវត្តិសិក្សា គម្រោង កូដ និងព័ត៌មានថ្មីៗរបស់ខ្ញុំ។",
+                        "zh": "展示我的学术背景、项目、代码和近况的个人主页。"
+                    },
+                    "languages": [
+                        "HTML",
+                        "CSS",
+                        "JavaScript"
+                    ],
+                    "thumbnailAlt": {
+                        "en": "Academic homepage thumbnail",
+                        "km": "រូបតូចនៃគេហទំព័រសិក្សា",
+                        "zh": "学术主页缩略图"
+                    },
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "A personal homepage for my academic background, projects, code, and updates."
+                                ],
+                                "km": [
+                                    "គេហទំព័រផ្ទាល់ខ្លួនសម្រាប់ប្រវត្តិសិក្សា គម្រោង កូដ និងព័ត៌មានថ្មីៗរបស់ខ្ញុំ។"
+                                ],
+                                "zh": [
+                                    "展示我的学术背景、项目、代码和近况的个人主页。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "meta",
+                            "text": {
+                                "en": "Personal website · HTML / CSS / JavaScript",
+                                "km": "គេហទំព័រផ្ទាល់ខ្លួន · HTML / CSS / JavaScript",
+                                "zh": "个人网站 · HTML / CSS / JavaScript"
+                            }
+                        },
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "The site uses a responsive layout, understated colors, and cyber-style text effects in the navigation."
+                                ],
+                                "km": [
+                                    "គេហទំព័រនេះមានប្លង់ឆ្លើយតបទៅនឹងទំហំអេក្រង់ ពណ៌សាមញ្ញ និងបែបផែនអក្សរនៅក្នុងម៉ឺនុយ។"
+                                ],
+                                "zh": [
+                                    "网站采用响应式布局、柔和的配色，并在导航中加入了科技风格的文字效果。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "figure",
+                            "alt": {
+                                "en": "Screenshot of the academic homepage project",
+                                "km": "រូបភាពអេក្រង់នៃគម្រោងគេហទំព័រសិក្សា",
+                                "zh": "学术主页项目截图"
+                            },
+                            "caption": {
+                                "en": "Academic homepage preview",
+                                "km": "ទិដ្ឋភាពគេហទំព័រសិក្សា",
+                                "zh": "学术主页预览"
+                            },
+                            "src": "asset/pro/pro1.1.png"
+                        },
+                        {
+                            "type": "table",
+                            "rows": [
+                                [
+                                    {
+                                        "en": "Type",
+                                        "km": "ប្រភេទ",
+                                        "zh": "类型"
+                                    },
+                                    {
+                                        "en": "Personal website",
+                                        "km": "គេហទំព័រផ្ទាល់ខ្លួន",
+                                        "zh": "个人网站"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "en": "Languages",
+                                        "km": "ភាសាកូដ",
+                                        "zh": "编程语言"
+                                    },
+                                    {
+                                        "en": "HTML, CSS, JavaScript",
+                                        "km": "HTML, CSS, JavaScript",
+                                        "zh": "HTML、CSS、JavaScript"
+                                    }
+                                ],
+                                [
+                                    {
+                                        "en": "Layout",
+                                        "km": "ប្លង់",
+                                        "zh": "布局"
+                                    },
+                                    {
+                                        "en": "Responsive",
+                                        "km": "ឆ្លើយតបតាមទំហំអេក្រង់",
+                                        "zh": "响应式"
+                                    }
+                                ]
+                            ]
+                        },
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    {
+                                        "text": "View the homepage",
+                                        "href": "#home"
+                                    }
+                                ],
+                                "km": [
+                                    {
+                                        "text": "មើលទំព័រដើម",
+                                        "href": "#home"
+                                    }
+                                ],
+                                "zh": [
+                                    {
+                                        "text": "查看首页",
+                                        "href": "#home"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "code-on-github": {
+                    "title": {
+                        "en": "Code on GitHub",
+                        "km": "កូដនៅលើ GitHub",
+                        "zh": "GitHub 上的代码"
+                    },
+                    "summary": {
+                        "en": "An overview of my public repositories and coding activity.",
+                        "km": "ទិដ្ឋភាពទូទៅនៃឃ្លាំងកូដសាធារណៈ និងសកម្មភាពសរសេរកូដរបស់ខ្ញុំ។",
+                        "zh": "我的公开代码仓库和编程动态概览。"
+                    },
+                    "thumbnailAlt": {
+                        "en": "Code on GitHub thumbnail",
+                        "km": "រូបតូចនៃកូដនៅលើ GitHub",
+                        "zh": "GitHub 代码缩略图"
+                    },
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "An overview of my public repositories and coding activity."
+                                ],
+                                "km": [
+                                    "ទិដ្ឋភាពទូទៅនៃឃ្លាំងកូដសាធារណៈ និងសកម្មភាពសរសេរកូដរបស់ខ្ញុំ។"
+                                ],
+                                "zh": [
+                                    "我的公开代码仓库和编程动态概览。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "Visit my GitHub profile to see my repositories and recent activity."
+                                ],
+                                "km": [
+                                    "សូមចូលមើលប្រវត្តិរូប GitHub របស់ខ្ញុំ ដើម្បីមើលឃ្លាំងកូដ និងសកម្មភាពថ្មីៗ។"
+                                ],
+                                "zh": [
+                                    "访问我的 GitHub 个人主页，查看代码仓库和近期动态。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    {
+                                        "text": "Browse my GitHub profile",
+                                        "link": "github"
+                                    }
+                                ],
+                                "km": [
+                                    {
+                                        "text": "មើលប្រវត្តិរូប GitHub របស់ខ្ញុំ",
+                                        "link": "github"
+                                    }
+                                ],
+                                "zh": [
+                                    {
+                                        "text": "浏览我的 GitHub 主页",
+                                        "link": "github"
+                                    }
+                                ]
+                            }
+                        }
+                    ]
+                },
+                "research-notes-demo": {
+                    "title": {
+                        "en": "Research notes demo",
+                        "km": "គំរូកំណត់ត្រាស្រាវជ្រាវ",
+                        "zh": "研究笔记示例"
+                    },
+                    "summary": {
+                        "en": "A sample project for organizing papers, questions, and findings.",
+                        "km": "គម្រោងគំរូសម្រាប់រៀបចំឯកសារស្រាវជ្រាវ សំណួរ និងលទ្ធផល។",
+                        "zh": "用于整理论文、问题和研究发现的示例项目。"
+                    },
+                    "thumbnailAlt": {
+                        "en": "Research notes demo thumbnail",
+                        "km": "រូបតូចនៃគំរូកំណត់ត្រាស្រាវជ្រាវ",
+                        "zh": "研究笔记示例缩略图"
+                    },
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "A sample project for organizing papers, questions, and findings."
+                                ],
+                                "km": [
+                                    "គម្រោងគំរូសម្រាប់រៀបចំឯកសារស្រាវជ្រាវ សំណួរ និងលទ្ធផល។"
+                                ],
+                                "zh": [
+                                    "用于整理论文、问题和研究发现的示例项目。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "This demo shows how a research notebook could group paper summaries, reading notes, and open questions by topic."
+                                ],
+                                "km": [
+                                    "គំរូនេះបង្ហាញរបៀបដែលកំណត់ត្រាស្រាវជ្រាវអាចដាក់ជាក្រុមតាមប្រធានបទ ដូចជា សេចក្ដីសង្ខេបអត្ថបទ កំណត់ត្រាអាន និងសំណួរដែលនៅត្រូវស្វែងរកចម្លើយ។"
+                                ],
+                                "zh": [
+                                    "这个示例展示了如何按主题整理论文摘要、阅读笔记和待解决的问题。"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            }
+        },
+        "languageLabel": {
+            "en": "Language",
+            "km": "ភាសា",
+            "zh": "语言"
+        }
+    }
+}
