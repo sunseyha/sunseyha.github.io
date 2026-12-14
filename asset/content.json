@@ -2,7 +2,7 @@
     "site": {
         "name": "Sun Seyha",
         "nativeName": "ស៊ុន​ សីហា / 孙抒晗",
-        "portrait": "asset/profile.jpg",
+        "portrait": "asset/profile-small.jpg",
         "links": {
             "linkedin": "https://www.linkedin.com/in/seyha-sun-3762461a1/",
             "github": "https://github.com/sunseyha",
@@ -20,6 +20,9 @@
                 "thumbnail": "asset/pro/pro1.jpg"
             },
             "image-converter": {
+                "thumbnail": "asset/pro/pro1.jpg"
+            },
+            "dictionary": {
                 "thumbnail": "asset/pro/pro1.jpg"
             }
         },
@@ -833,6 +836,56 @@
                             "type": "tool",
                             "mount": "mountPngToJpeg",
                             "base": "tools/image-converter/"
+                        }
+                    ]
+                },
+                "dictionary": {
+                    "title": {
+                        "en": "Khmer Dictionary",
+                        "km": "វចនានុក្រមខ្មែរ",
+                        "zh": "高棉语字典"
+                    },
+                    "summary": {
+                        "en": "Search Khmer words and read their definitions and examples in Khmer.",
+                        "km": "ស្វែងរកពាក្យខ្មែរ និងអាននិយមន័យ ព្រមទាំងឧទាហរណ៍ជាភាសាខ្មែរ។",
+                        "zh": "搜索高棉语单词，查看高棉语释义和例句。"
+                    },
+                    "languages": [
+                        "JavaScript"
+                    ],
+                    "thumbnailAlt": {
+                        "en": "Khmer Dictionary thumbnail",
+                        "km": "រូបតូចនៃវចនានុក្រមខ្មែរ",
+                        "zh": "高棉语字典缩略图"
+                    },
+                    "blocks": [
+                        {
+                            "type": "paragraph",
+                            "parts": {
+                                "en": [
+                                    "Type a Khmer word, then click a result to see its definition, part of speech and examples."
+                                ],
+                                "km": [
+                                    "វាយពាក្យខ្មែរ រួចចុចលើលទ្ធផល ដើម្បីមើលនិយមន័យ ថ្នាក់ពាក្យ និងឧទាហរណ៍។"
+                                ],
+                                "zh": [
+                                    "输入高棉语单词，然后点击结果查看释义、词性和例句。"
+                                ]
+                            }
+                        },
+                        {
+                            "type": "meta",
+                            "text": {
+                                "en": "Web tool · JavaScript",
+                                "km": "ឧបករណ៍វេប · JavaScript",
+                                "zh": "网页工具 · JavaScript"
+                            }
+                        },
+                        {
+                            "type": "tool",
+                            "mount": "mountDictionary",
+                            "version": 2,
+                            "base": "tools/dictionary/"
                         }
                     ]
                 }

@@ -171,7 +171,7 @@ element.className = "project-tool";
 const mount = () => window[block.mount](element, block.base);
 if (window[block.mount]) mount();
 else { const script = document.createElement("script");
-script.src = block.base + "tool.js";
+script.src = block.base + "tool.js" + (block.version ? `?v=${block.version}` : "");
 script.onload = mount;
 script.onerror = () => (element.textContent = "Could not load the tool.");
 document.head.append(script);
@@ -296,7 +296,8 @@ removePortraitListeners = () => { aboutBody.removeEventListener("scroll", update
 desktopLayout.removeEventListener("change", updatePortrait);
 };
 } 
-fetch("asset/content.json") .then((response) => { if (!response.ok) throw new Error(`Could not load content: ${response.status}`);
+fetch("asset/content.json?v=2") // raise v here and in index.html when the site files change
+  .then((response) => { if (!response.ok) throw new Error(`Could not load content: ${response.status}`);
 return response.json();
 }) .then((data) => { content = data;
 language = getInitialLanguage(content.languageOrder, content.defaultLanguage);

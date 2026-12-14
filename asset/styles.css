@@ -1,9 +1,22 @@
+/* Small "-core" fonts cover normal text. The full fonts are only downloaded when a page
+   uses a character outside them. A later rule wins, so each "-core" rule comes second.
+   Rebuild with tools/build-fonts.py. */
 @font-face {
   font-family: "Site Noto Sans";
   src: url("fonts/NotoSans.woff2") format("woff2");
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
+  unicode-range: U+370-52F, U+900-97F, U+1AB0-1ACE, U+1C80-1C88, U+1D00-1FFE, U+2150-218F, U+2C60-2C7F, U+2DE0-2E5D, U+A640-A7FF, U+AB30-AB6B, U+FB00-FB06;
+}
+
+@font-face {
+  font-family: "Site Noto Sans";
+  src: url("fonts/NotoSans-core.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+20-36F, U+2000-209C, U+20A0-20C0, U+2100-214F, U+2212;
 }
 
 @font-face {
@@ -12,6 +25,7 @@
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
+  unicode-range: U+1780-17FF, U+19E0-19FF, U+200B-200D, U+25CC;
 }
 
 @font-face {
@@ -20,6 +34,16 @@
   font-style: normal;
   font-weight: 400;
   font-display: swap;
+  unicode-range: U+2E80-2FDF, U+3000-33FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF, U+20000-3FFFF;
+}
+
+@font-face {
+  font-family: "Site Noto Sans SC";
+  src: url("fonts/NotoSansSC-core.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+2192, U+3001, U+3002, U+4E0A, U+4E0D, U+4E0E, U+4E1A, U+4E2A, U+4E2D, U+4E3A, U+4E3B, U+4E49, U+4E5F, U+4E60, U+4E86, U+4E8E, U+4E92, U+4EA4, U+4EAB, U+4EAC, U+4EBA, U+4ED3, U+4EE3, U+4EE5, U+4EF6, U+4F1A, U+4F4D, U+4F55, U+4F5C, U+4F60, U+4F73, U+4F7F, U+4F8B, U+5165, U+516C, U+5173, U+5177, U+5178, U+5185, U+51B3, U+51B5, U+51FA, U+51FB, U+5206, U+5207, U+5217, U+5230, U+524D, U+52A0, U+52A8, U+5317, U+5355, U+5386, U+53CA, U+53D1, U+53E5, U+53EF, U+53F0, U+540E, U+548C, U+54C1, U+54CD, U+5668, U+56FD, U+56FE, U+5728, U+578B, U+58EB, U+5907, U+5916, U+591A, U+5927, U+5982, U+5B57, U+5B59, U+5B66, U+5BB9, U+5BCC, U+5BFC, U+5C06, U+5C3C, U+5C40, U+5C55, U+5DE5, U+5E03, U+5E73, U+5E76, U+5E93, U+5E94, U+5EB7, U+5F00, U+5F0F, U+5F85, U+6001, U+6027, U+60C5, U+60F3, U+6211, U+6216, U+622A, U+627E, U+6280, U+6292, U+62E9, U+6301, U+6309, U+6362, U+63A5, U+641C, U+6458, U+652F, U+653B, U+6548, U+6559, U+6574, U+6587, U+65B9, U+662F, U+6657, U+666F, U+66F4, U+6709, U+671F, U+672F, U+673A, U+679C, U+67B6, U+67D4, U+67E5, U+683C, U+6846, U+68C9, U+6982, U+6B22, U+6C47, U+6CA1, U+6D01, U+6D3B, U+6D45, U+6D4F, U+6DF1, U+70B9, U+7136, U+7167, U+7247, U+724C, U+73B0, U+7406, U+751F, U+7528, U+754C, U+7565, U+7684, U+76EE, U+76F4, U+76F8, U+770B, U+7801, U+7814, U+7855, U+793A, U+793E, U+79BB, U+79D1, U+7A0B, U+7A76, U+7AD9, U+7B14, U+7B49, U+7B80, U+7C7B, U+7CFB, U+7D22, U+7ECF, U+7ED3, U+7F16, U+7F29, U+7F51, U+804C, U+8054, U+80B2, U+80CC, U+80FD, U+822A, U+8272, U+82E5, U+884C, U+8868, U+8981, U+89C8, U+89E3, U+8A00, U+8BA4, U+8BB0, U+8BBA, U+8BBE, U+8BBF, U+8BCD, U+8BE6, U+8BED, U+8BF7, U+8BFB, U+8F6C, U+8F93, U+8FC7, U+8FCE, U+8FD0, U+8FD1, U+8FD9, U+9009, U+901A, U+90E8, U+914D, U+91C7, U+91CA, U+91CC, U+95EE, U+9605, U+96C6, U+9762, U+9875, U+9879, U+9884, U+9898, U+98CE, U+9996, U+9AD8, U+9ED8, U+FF08, U+FF09, U+FF0C, U+FF1A;
 }
 
 :root {
@@ -649,3 +673,13 @@ h1 {
 .tool-info { color: var(--muted); font-size: 14px; overflow-wrap: anywhere; }
 .tool-action { flex: none; }
 .tool-info.tool-error { color: crimson; }
+
+.dict-form { display: flex; flex-wrap: wrap; gap: 8px; max-width: 560px; margin: 0 0 12px; }
+.dict-label { flex: 0 0 100%; color: var(--heading); font-weight: 600; }
+.project-tool .dict-search { flex: 1; min-width: 0; padding: 8px 12px; border: 1px solid var(--border); border-radius: 6px; background: var(--background); }
+.dict-item { border-bottom: 1px solid var(--border); }
+.project-tool .dict-word { width: 100%; padding: 8px 0; border: 0; color: var(--link); text-align: left; }
+.dict-word:hover { text-decoration: underline; text-underline-offset: 4px; }
+.dict-box { padding: 0 0 12px 16px; overflow-wrap: anywhere; }
+.dict-definition + .dict-definition { margin-top: 10px; }
+.dict-pos { padding: 1px 6px; border: 1px solid var(--border); color: var(--muted); font-size: 14px; }
